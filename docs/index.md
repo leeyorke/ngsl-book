@@ -34,7 +34,10 @@
 
 全部 2809 个 NGSL 词条均在 12 篇中出现过至少一次（含常见变形：复数、-ed、-ing、比较级）。校验方式为逐词正则匹配，而非编写者自报。个别抽象词（如 `mechanism`、`stability`、`commitment`）因主题关联弱，被安排在特定小节中承载——如果这些段落读起来偏生硬，可以跳过，不影响全文。
 
-## 相关笔记
+## 配套音频
 
-- 词源文件：`D:\myfile\NGSL词汇表\NGSL_1.2_stats.csv`
-- 配套音频：[NGSl-网易云播客](https://music.163.com/#/djradio?id=1499653032)
+<div style="display: flex; gap: 10px; justify-content: left; align-items: flex-start; margin: 15px;">
+  <iframe frameborder="no" border="0" marginwidth="0" marginheight="0" width=330 height=450 src="//music.163.com/outchain/player?type=4&id=1499653032&auto=0&height=430"></iframe>
+</div>
+
+- 源地址：[NGSl-网易云播客](https://music.163.com/#/djradio?id=1499653032)
